@@ -170,6 +170,14 @@
         <td></td>
         <td><a href="https://cursor.com/cn/cli" target="_blank">🔗</a></td>
     </tr> 
+    <tr>
+        <td>5</td>
+        <td><img src="https://useai.live/hermes/assets/site-logo-32.png" alt="favicon" style="height: 20px !important;width: 20px !important;"></td>
+        <td><a href="https://useai.live/hermes/" target="_blank">小马AI Hermes 中文增强包</a></td>
+        <td>Hermes Agent 中文补丁与一键安装器，支持中文界面、飞书/Telegram 网关提示和配对审批文案。</td>
+        <td></td>
+        <td><a href="https://useai.live/hermes/" target="_blank">🔗</a></td>
+    </tr>
 </table>
 
 
